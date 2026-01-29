@@ -1,0 +1,6 @@
+nul
+__pycache__/
+.env
+.env.*
+.cache/
+.claude
